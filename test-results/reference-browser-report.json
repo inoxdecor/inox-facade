@@ -1,0 +1,53 @@
+{
+  "widths": [
+    {
+      "width": 375,
+      "homepage": 200,
+      "allFiveTabs": true,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "homepage": 200,
+      "allFiveTabs": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "homepage": 200,
+      "allFiveTabs": true,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "homepage": 200,
+      "allFiveTabs": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "homepage": 200,
+      "allFiveTabs": true,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "homepage": 200,
+      "allFiveTabs": true,
+      "overflow": false
+    }
+  ],
+  "interactions": [
+    "Eight box sizes and wall-thickness selection",
+    "Bamboo diameter and illustrative spacing",
+    "Keyboard tab navigation wraps correctly",
+    "Product thumbnails, modal zoom and Escape close",
+    "Perforation patterns, sunlight direction and geometry twist redraw",
+    "Grouped finish swatches and enlarged texture",
+    "Collection-prefilled inquiry, validation and honest mailto fallback",
+    "Mobile navigation closes and updates its accessible state",
+    "Reduced-motion hero and content",
+    "All 52 imported reference images return successfully"
+  ],
+  "errors": []
+}

@@ -1,0 +1,45 @@
+{
+  "viewports": [
+    {
+      "width": 375,
+      "allSections": true,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "allSections": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "allSections": true,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "allSections": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "allSections": true,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "allSections": true,
+      "overflow": false
+    }
+  ],
+  "checks": [
+    "Drawing/building buttons and native scroll interpolation",
+    "Accurate comparison, system swap, finish selection and keyboard wipe",
+    "All 15 source detail views load; original drawing enlargement works",
+    "Day/dusk/evening, material and light direction, original-photo toggle",
+    "Collection-specific samples, six-item limit, remove and validated persistence",
+    "Sample email includes board and project; no fake confirmation or stored contact data",
+    "Printable PDF board and reduced-motion static hero",
+    "Filled-board mobile layout and clear action"
+  ],
+  "errors": []
+}

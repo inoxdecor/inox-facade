@@ -1,0 +1,662 @@
+[
+  {
+    "path": "/images/hero/facade.webp",
+    "sourcePage": 4,
+    "crop": [
+      599,
+      273,
+      1100,
+      477
+    ],
+    "width": 1253,
+    "height": 511
+  },
+  {
+    "path": "/images/applications/fluting-facade.webp",
+    "sourcePage": 4,
+    "crop": [
+      599,
+      21,
+      853,
+      261
+    ],
+    "width": 636,
+    "height": 601
+  },
+  {
+    "path": "/images/applications/fluting-wall.webp",
+    "sourcePage": 4,
+    "crop": [
+      599,
+      488,
+      846,
+      721
+    ],
+    "width": 618,
+    "height": 583
+  },
+  {
+    "path": "/images/applications/fluting-interior.webp",
+    "sourcePage": 4,
+    "crop": [
+      856,
+      488,
+      1100,
+      605
+    ],
+    "width": 610,
+    "height": 293
+  },
+  {
+    "path": "/images/applications/fluting-ceiling.webp",
+    "sourcePage": 4,
+    "crop": [
+      856,
+      612,
+      1100,
+      721
+    ],
+    "width": 610,
+    "height": 273
+  },
+  {
+    "path": "/images/products/fluting-series.webp",
+    "sourcePage": 4,
+    "crop": [
+      330,
+      64,
+      556,
+      301
+    ],
+    "width": 565,
+    "height": 593
+  },
+  {
+    "path": "/images/technical/fluting-profiles.webp",
+    "sourcePage": 4,
+    "crop": [
+      32,
+      484,
+      545,
+      603
+    ],
+    "width": 1283,
+    "height": 298
+  },
+  {
+    "path": "/images/products/box-profiles.webp",
+    "sourcePage": 5,
+    "crop": [
+      331,
+      83,
+      542,
+      308
+    ],
+    "width": 528,
+    "height": 563
+  },
+  {
+    "path": "/images/technical/box-profiles.webp",
+    "sourcePage": 5,
+    "crop": [
+      35,
+      328,
+      540,
+      398
+    ],
+    "width": 1263,
+    "height": 175
+  },
+  {
+    "path": "/images/applications/box-facade.webp",
+    "sourcePage": 5,
+    "crop": [
+      922,
+      250,
+      1097,
+      399
+    ],
+    "width": 438,
+    "height": 373
+  },
+  {
+    "path": "/images/applications/box-ceiling.webp",
+    "sourcePage": 5,
+    "crop": [
+      575,
+      383,
+      835,
+      550
+    ],
+    "width": 651,
+    "height": 418
+  },
+  {
+    "path": "/images/applications/box-house.webp",
+    "sourcePage": 5,
+    "crop": [
+      575,
+      558,
+      1097,
+      685
+    ],
+    "width": 1306,
+    "height": 318
+  },
+  {
+    "path": "/images/applications/perforated-facade.webp",
+    "sourcePage": 6,
+    "crop": [
+      858,
+      23,
+      1100,
+      287
+    ],
+    "width": 605,
+    "height": 661
+  },
+  {
+    "path": "/images/applications/perforated-screen.webp",
+    "sourcePage": 6,
+    "crop": [
+      584,
+      516,
+      793,
+      673
+    ],
+    "width": 523,
+    "height": 393
+  },
+  {
+    "path": "/images/applications/perforated-canopy.webp",
+    "sourcePage": 6,
+    "crop": [
+      584,
+      321,
+      793,
+      489
+    ],
+    "width": 523,
+    "height": 421
+  },
+  {
+    "path": "/images/products/perforated-panels.webp",
+    "sourcePage": 6,
+    "crop": [
+      76,
+      464,
+      276,
+      651
+    ],
+    "width": 500,
+    "height": 468
+  },
+  {
+    "path": "/images/technical/perforated-patterns.webp",
+    "sourcePage": 6,
+    "crop": [
+      37,
+      343,
+      313,
+      391
+    ],
+    "width": 691,
+    "height": 121
+  },
+  {
+    "path": "/images/applications/designer-facade.webp",
+    "sourcePage": 7,
+    "crop": [
+      369,
+      28,
+      528,
+      281
+    ],
+    "width": 398,
+    "height": 633
+  },
+  {
+    "path": "/images/applications/designer-ceiling.webp",
+    "sourcePage": 7,
+    "crop": [
+      561,
+      28,
+      853,
+      261
+    ],
+    "width": 731,
+    "height": 583
+  },
+  {
+    "path": "/images/applications/designer-detail.webp",
+    "sourcePage": 7,
+    "crop": [
+      860,
+      28,
+      1060,
+      260
+    ],
+    "width": 500,
+    "height": 580
+  },
+  {
+    "path": "/images/products/designer-panels.webp",
+    "sourcePage": 7,
+    "crop": [
+      561,
+      582,
+      801,
+      688
+    ],
+    "width": 601,
+    "height": 265
+  },
+  {
+    "path": "/images/technical/designer-patterns.webp",
+    "sourcePage": 7,
+    "crop": [
+      35,
+      438,
+      508,
+      519
+    ],
+    "width": 1183,
+    "height": 203
+  },
+  {
+    "path": "/images/products/aluminium-bamboo.webp",
+    "sourcePage": 8,
+    "crop": [
+      352,
+      34,
+      545,
+      383
+    ],
+    "width": 483,
+    "height": 873
+  },
+  {
+    "path": "/images/applications/bamboo-ceiling.webp",
+    "sourcePage": 8,
+    "crop": [
+      578,
+      21,
+      1099,
+      274
+    ],
+    "width": 1303,
+    "height": 633
+  },
+  {
+    "path": "/images/applications/bamboo-wall.webp",
+    "sourcePage": 8,
+    "crop": [
+      857,
+      283,
+      1099,
+      492
+    ],
+    "width": 606,
+    "height": 523
+  },
+  {
+    "path": "/images/applications/bamboo-interior.webp",
+    "sourcePage": 8,
+    "crop": [
+      578,
+      283,
+      846,
+      492
+    ],
+    "width": 670,
+    "height": 523
+  },
+  {
+    "path": "/images/technical/bamboo-profiles.webp",
+    "sourcePage": 8,
+    "crop": [
+      42,
+      451,
+      510,
+      562
+    ],
+    "width": 1170,
+    "height": 278
+  },
+  {
+    "path": "/images/hero/cover.webp",
+    "sourcePage": 1,
+    "crop": [
+      283,
+      0,
+      833,
+      520
+    ],
+    "width": 1376,
+    "height": 1300
+  },
+  {
+    "path": "/images/hero/perforated.webp",
+    "sourcePage": 9,
+    "crop": [
+      282,
+      0,
+      837,
+      265
+    ],
+    "width": 1388,
+    "height": 663
+  },
+  {
+    "path": "/images/brand/logo.webp",
+    "sourcePage": 2,
+    "crop": [
+      38,
+      32,
+      121,
+      123
+    ],
+    "width": 208,
+    "height": 228
+  },
+  {
+    "path": "/images/finishes/wooden-oak.webp",
+    "sourcePage": 4,
+    "crop": [
+      47,
+      365,
+      93,
+      414
+    ],
+    "width": 116,
+    "height": 123
+  },
+  {
+    "path": "/images/finishes/teak-wood.webp",
+    "sourcePage": 4,
+    "crop": [
+      109,
+      365,
+      155,
+      414
+    ],
+    "width": 116,
+    "height": 123
+  },
+  {
+    "path": "/images/finishes/walnut.webp",
+    "sourcePage": 4,
+    "crop": [
+      171,
+      365,
+      217,
+      414
+    ],
+    "width": 116,
+    "height": 123
+  },
+  {
+    "path": "/images/finishes/coffee-brown.webp",
+    "sourcePage": 4,
+    "crop": [
+      233,
+      365,
+      279,
+      414
+    ],
+    "width": 116,
+    "height": 123
+  },
+  {
+    "path": "/images/finishes/champagne-gold.webp",
+    "sourcePage": 4,
+    "crop": [
+      295,
+      365,
+      341,
+      414
+    ],
+    "width": 116,
+    "height": 123
+  },
+  {
+    "path": "/images/finishes/slate-grey.webp",
+    "sourcePage": 4,
+    "crop": [
+      357,
+      365,
+      403,
+      414
+    ],
+    "width": 116,
+    "height": 123
+  },
+  {
+    "path": "/images/finishes/jet-black.webp",
+    "sourcePage": 4,
+    "crop": [
+      419,
+      365,
+      465,
+      414
+    ],
+    "width": 116,
+    "height": 123
+  },
+  {
+    "path": "/images/finishes/custom-ral.webp",
+    "sourcePage": 4,
+    "crop": [
+      481,
+      365,
+      527,
+      414
+    ],
+    "width": 116,
+    "height": 123
+  },
+  {
+    "path": "/images/finishes/moso-bamboo.webp",
+    "sourcePage": 8,
+    "crop": [
+      59,
+      589,
+      109,
+      639
+    ],
+    "width": 126,
+    "height": 126
+  },
+  {
+    "path": "/images/finishes/green-bamboo.webp",
+    "sourcePage": 8,
+    "crop": [
+      136,
+      589,
+      186,
+      639
+    ],
+    "width": 125,
+    "height": 126
+  },
+  {
+    "path": "/images/technical/fluting-profile-01.webp",
+    "sourcePage": 4,
+    "crop": [
+      32,
+      485,
+      157,
+      512
+    ],
+    "width": 313,
+    "height": 68
+  },
+  {
+    "path": "/images/technical/fluting-profile-02.webp",
+    "sourcePage": 4,
+    "crop": [
+      160,
+      485,
+      280,
+      512
+    ],
+    "width": 300,
+    "height": 68
+  },
+  {
+    "path": "/images/technical/fluting-profile-03.webp",
+    "sourcePage": 4,
+    "crop": [
+      290,
+      485,
+      410,
+      512
+    ],
+    "width": 300,
+    "height": 68
+  },
+  {
+    "path": "/images/technical/fluting-profile-04.webp",
+    "sourcePage": 4,
+    "crop": [
+      415,
+      485,
+      545,
+      512
+    ],
+    "width": 326,
+    "height": 68
+  },
+  {
+    "path": "/images/technical/fluting-profile-05.webp",
+    "sourcePage": 4,
+    "crop": [
+      32,
+      520,
+      157,
+      547
+    ],
+    "width": 313,
+    "height": 68
+  },
+  {
+    "path": "/images/technical/fluting-profile-06.webp",
+    "sourcePage": 4,
+    "crop": [
+      160,
+      520,
+      280,
+      547
+    ],
+    "width": 300,
+    "height": 68
+  },
+  {
+    "path": "/images/technical/fluting-profile-07.webp",
+    "sourcePage": 4,
+    "crop": [
+      290,
+      520,
+      410,
+      547
+    ],
+    "width": 300,
+    "height": 68
+  },
+  {
+    "path": "/images/technical/fluting-profile-08.webp",
+    "sourcePage": 4,
+    "crop": [
+      415,
+      520,
+      545,
+      547
+    ],
+    "width": 326,
+    "height": 68
+  },
+  {
+    "path": "/images/technical/fluting-profile-09.webp",
+    "sourcePage": 4,
+    "crop": [
+      32,
+      552,
+      157,
+      578
+    ],
+    "width": 313,
+    "height": 65
+  },
+  {
+    "path": "/images/technical/fluting-profile-10.webp",
+    "sourcePage": 4,
+    "crop": [
+      160,
+      552,
+      280,
+      578
+    ],
+    "width": 300,
+    "height": 65
+  },
+  {
+    "path": "/images/technical/fluting-profile-11.webp",
+    "sourcePage": 4,
+    "crop": [
+      290,
+      552,
+      410,
+      578
+    ],
+    "width": 300,
+    "height": 65
+  },
+  {
+    "path": "/images/technical/fluting-profile-12.webp",
+    "sourcePage": 4,
+    "crop": [
+      415,
+      552,
+      545,
+      578
+    ],
+    "width": 326,
+    "height": 65
+  },
+  {
+    "path": "/images/technical/fluting-profile-13.webp",
+    "sourcePage": 4,
+    "crop": [
+      49,
+      582,
+      182,
+      603
+    ],
+    "width": 333,
+    "height": 53
+  },
+  {
+    "path": "/images/technical/fluting-profile-14.webp",
+    "sourcePage": 4,
+    "crop": [
+      220,
+      582,
+      342,
+      603
+    ],
+    "width": 305,
+    "height": 53
+  },
+  {
+    "path": "/images/technical/fluting-profile-15.webp",
+    "sourcePage": 4,
+    "crop": [
+      405,
+      582,
+      539,
+      603
+    ],
+    "width": 336,
+    "height": 53
+  }
+]

@@ -1,0 +1,414 @@
+{
+  "routeChecks": [
+    {
+      "route": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/fluting-series",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/box-profiles",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/perforated-panels",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/designer-panels",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/aluminium-bamboo",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/applications",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/finishes",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 375,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/fluting-series",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/box-profiles",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/perforated-panels",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/designer-panels",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/aluminium-bamboo",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/applications",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/finishes",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 430,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/fluting-series",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/box-profiles",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/perforated-panels",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/designer-panels",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/aluminium-bamboo",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/applications",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/finishes",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/fluting-series",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/box-profiles",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/perforated-panels",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/designer-panels",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/aluminium-bamboo",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/applications",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/finishes",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/fluting-series",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/box-profiles",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/perforated-panels",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/designer-panels",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/aluminium-bamboo",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/applications",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/finishes",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/fluting-series",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/box-profiles",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/perforated-panels",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/designer-panels",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/collections/aluminium-bamboo",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/applications",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/finishes",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    }
+  ],
+  "interactions": [
+    "Box size and thickness update configuration",
+    "Original fluting drawing selection updates the image and inquiry",
+    "Perforation pattern, light direction and custom inquiry state",
+    "Finish family filter, swatch selection and magnification",
+    "Application gallery filtering",
+    "Engineering specification comparison",
+    "Mobile menu navigation and close",
+    "Inquiry prefills, native validation and honest mailto draft",
+    "All 17 unique internal link and download targets return successfully",
+    "Sitemap, robots and unknown collection 404",
+    "Reduced-motion fallback"
+  ],
+  "errors": []
+}
